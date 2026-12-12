@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment / secrets - never commit these
+.env
+*.env
+.streamlit/secrets.toml
+
+# Runtime data (local SQLite ledger)
+*.db
+*.sqlite3
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local tools (gh binary etc.)
+.tools/

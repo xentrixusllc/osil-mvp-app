@@ -1,0 +1,31 @@
+Number,State,Business service,Configuration Item,Root cause,Short description,First reported,Closed,Assignment group,Known error
+PRB300001,Closed,Voice & Telephony,VOICE-SBC-01,Connection pool exhaustion under peak load,Recurring voice & telephony instability cluster,2025-12-24 03:21:42,2026-01-28 03:21:42,Network Ops,false
+PRB300002,Closed,Voice & Telephony,VOICE-GW-01,Schema change without downstream coordination,Recurring voice & telephony instability cluster,2025-12-23 21:00:56,2026-01-24 21:00:56,Network Ops,false
+PRB300003,Open,Payment Gateway,PAY-API-01,Expired intermediate certificate,Recurring payment gateway instability cluster,2026-02-13 20:38:40,,Integration Ops,true
+PRB300004,Open,Voice & Telephony,VOICE-SBC-01,Firewall rule shadowing after network change,Recurring voice & telephony instability cluster,2026-02-22 04:18:59,,Network Ops,false
+PRB300005,Open,Customer Portal,WEB-PORTAL-01,Expired intermediate certificate,Recurring customer portal instability cluster,2026-02-17 12:36:34,,Web Team,false
+PRB300006,Closed,Payment Gateway,PAY-API-01,Connection pool exhaustion under peak load,Recurring payment gateway instability cluster,2026-01-22 00:52:56,2026-02-05 00:52:56,Integration Ops,true
+PRB300007,Open,Reporting Engine,RPT-BI-01,Firewall rule shadowing after network change,Recurring reporting engine instability cluster,2026-02-23 15:55:09,,Data Engineering,false
+PRB300008,Closed,Payment Gateway,PAY-ACH-01,,Recurring payment gateway instability cluster,2026-02-11 01:00:14,2026-03-02 01:00:14,Integration Ops,false
+PRB300009,Open,Reporting Engine,RPT-BI-01,Connection pool exhaustion under peak load,Recurring reporting engine instability cluster,2026-02-09 05:36:16,,Data Engineering,false
+PRB300010,Closed,Payment Gateway,PAY-SWIFT-01,Firewall rule shadowing after network change,Recurring payment gateway instability cluster,2026-01-25 19:45:35,2026-01-31 19:45:35,Integration Ops,false
+PRB300011,Open,Mobile App,MOB-AND-01,,Recurring mobile app instability cluster,2026-02-28 19:15:12,,Mobile Engineering,false
+PRB300012,Open,Payment Gateway,PAY-API-01,Memory leak in worker process,Recurring payment gateway instability cluster,2026-02-27 10:37:43,,Integration Ops,true
+PRB300013,Closed,Customer Portal,WEB-PORTAL-01,Firewall rule shadowing after network change,Recurring customer portal instability cluster,2026-01-23 00:50:45,2026-02-02 00:50:45,Web Team,true
+PRB300014,Closed,Customer Portal,WEB-CDN-01,Memory leak in worker process,Recurring customer portal instability cluster,2026-01-31 03:50:23,2026-03-03 03:50:23,Web Team,false
+PRB300015,Closed,Reporting Engine,RPT-BI-01,Connection pool exhaustion under peak load,Recurring reporting engine instability cluster,2026-02-05 09:08:50,2026-03-10 09:08:50,Data Engineering,false
+PRB300016,Closed,Voice & Telephony,VOICE-GW-01,Expired intermediate certificate,Recurring voice & telephony instability cluster,2026-01-20 19:36:57,2026-02-26 19:36:57,Network Ops,true
+PRB300017,Closed,Inventory System,INV-DB-01,Rate limit misconfiguration on upstream API,Recurring inventory system instability cluster,2026-01-05 03:57:03,2026-02-06 03:57:03,Platform Eng,true
+PRB300018,Closed,Voice & Telephony,VOICE-GW-01,Schema change without downstream coordination,Recurring voice & telephony instability cluster,2026-02-19 09:24:22,2026-02-24 09:24:22,Network Ops,false
+PRB300019,Closed,Voice & Telephony,VOICE-SBC-01,Connection pool exhaustion under peak load,Recurring voice & telephony instability cluster,2026-01-23 17:24:32,2026-02-25 17:24:32,Network Ops,false
+PRB300020,Closed,Voice & Telephony,VOICE-SBC-01,Rate limit misconfiguration on upstream API,Recurring voice & telephony instability cluster,2026-01-26 10:45:50,2026-02-22 10:45:50,Network Ops,true
+PRB300021,Closed,Customer Portal,WEB-PORTAL-01,Expired intermediate certificate,Recurring customer portal instability cluster,2026-01-21 04:03:29,2026-02-21 04:03:29,Web Team,false
+PRB300022,Closed,Inventory System,INV-APP-01,Stale cache invalidation on deploy,Recurring inventory system instability cluster,2025-12-23 08:03:32,2026-01-27 08:03:32,Platform Eng,false
+PRB300023,Closed,Voice & Telephony,VOICE-GW-01,Config drift between load-balanced nodes,Recurring voice & telephony instability cluster,2025-12-24 05:53:15,2026-01-20 05:53:15,Network Ops,true
+PRB300024,Closed,Mobile App,MOB-AND-01,Schema change without downstream coordination,Recurring mobile app instability cluster,2026-01-13 19:11:54,2026-02-04 19:11:54,Mobile Engineering,false
+PRB300025,Open,Voice & Telephony,VOICE-GW-01,Expired intermediate certificate,Recurring voice & telephony instability cluster,2026-03-06 09:55:04,,Network Ops,true
+PRB300026,Closed,Reporting Engine,RPT-BI-01,Schema change without downstream coordination,Recurring reporting engine instability cluster,2026-02-23 10:53:16,2026-03-11 10:53:16,Data Engineering,false
+PRB300027,Closed,Payment Gateway,PAY-ACH-01,Firewall rule shadowing after network change,Recurring payment gateway instability cluster,2025-12-27 02:27:32,2026-01-23 02:27:32,Integration Ops,false
+PRB300028,Closed,Mobile App,MOB-IOS-01,Memory leak in worker process,Recurring mobile app instability cluster,2026-01-18 17:38:16,2026-02-08 17:38:16,Mobile Engineering,true
+PRB300029,Closed,Customer Portal,WEB-PORTAL-01,Connection pool exhaustion under peak load,Recurring customer portal instability cluster,2026-01-12 17:50:22,2026-01-17 17:50:22,Web Team,false
+PRB300030,Closed,Mobile App,MOB-AND-01,Rate limit misconfiguration on upstream API,Recurring mobile app instability cluster,2026-02-10 17:47:59,2026-03-05 17:47:59,Mobile Engineering,false

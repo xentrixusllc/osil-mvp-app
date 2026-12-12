@@ -1,0 +1,67 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"/></head>
+<body>
+<script>
+/* OSIL session bridge: bidirectional localStorage access for the Streamlit
+   app. Python reads the stored auth token via the component return value
+   and writes/clears it via component args. Self-contained: implements the
+   stable Streamlit Component wire protocol directly (postMessage), no
+   external dependencies. */
+(function () {
+  var KEY = "osil_session";
+  var TTL_MS = 43200 * 1000; // 12h, mirrored server-side in app.py
+
+  function send(type, data) {
+    window.parent.postMessage(
+      Object.assign({ isStreamlitMessage: true, type: type }, data || {}),
+      "*"
+    );
+  }
+
+  function readRaw() {
+    try {
+      var raw = window.localStorage.getItem(KEY);
+      if (!raw) return "";
+      var data = JSON.parse(raw);
+      if (!data.exp || data.exp < Date.now()) {
+        window.localStorage.removeItem(KEY);
+        return "";
+      }
+      return raw; // full JSON payload {v, exp}; Python parses and validates
+    } catch (e) { return ""; }
+  }
+
+  function writeToken(v) {
+    try {
+      if (v) {
+        window.localStorage.setItem(
+          KEY, JSON.stringify({ v: v, exp: Date.now() + TTL_MS })
+        );
+      } else {
+        window.localStorage.removeItem(KEY);
+      }
+    } catch (e) {}
+  }
+
+  function handleRender(msg) {
+    var args = msg.args || {};
+    if (args.clear === true) { writeToken(""); }
+    else if (typeof args.set === "string" && args.set) { writeToken(args.set); }
+    send("streamlit:setComponentValue", { value: readRaw(), dataType: "json" });
+  }
+
+  window.addEventListener("message", function (event) {
+    var d = event.data;
+    if (!d || typeof d !== "object") return;
+    // NOTE: the host's render message carries only {type, args, ...} — no
+    // isStreamlitMessage flag (that flag is for component -> host messages).
+    if (d.type === "streamlit:render") handleRender(d);
+  });
+
+  send("streamlit:componentReady", { apiVersion: 1 });
+  send("streamlit:setFrameHeight", { height: 0 });
+})();
+</script>
+</body>
+</html>

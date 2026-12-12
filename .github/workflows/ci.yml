@@ -1,0 +1,28 @@
+name: ci
+
+on: [push]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies (validates requirements.txt resolution)
+        run: pip install -r requirements.txt
+
+      - name: Compile all Python sources
+        run: python -m py_compile app.py osil_core/*.py osil_reporting/*.py osil_platform/*.py connectors/*.py osil_telemetry/*.py osil_ui/*.py
+
+      - name: Confirm no committed secrets (env-var names only, no values)
+        run: |
+          if grep -RnE "(password|secret|token)\s*=\s*['\"][^'\"]{8,}" \
+            --include="*.py" --exclude-dir=.git . ; then
+            echo "Possible hardcoded secret found"; exit 1
+          else
+            echo "No hardcoded secrets detected"
+          fi

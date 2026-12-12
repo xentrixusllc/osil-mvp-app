@@ -1,0 +1,106 @@
+Number,Catalog item,Requested for,State,Opened,Closed,Assignment group
+RITM400001,Distribution List Update,user.857,Closed,2025-12-26 03:48:09,2025-12-26 06:27:27,Service Desk
+RITM400002,Password Reset,user.531,Closed,2025-12-17 06:43:40,2025-12-17 22:25:50,Service Desk
+RITM400003,VPN Access Request,user.526,Closed,2026-01-11 21:45:52,2026-01-11 23:58:34,Service Desk
+RITM400004,Software Installation,user.146,Closed,2026-01-04 11:11:27,2026-01-04 15:30:41,Service Desk
+RITM400005,Shared Drive Access,user.338,Closed,2026-03-14 16:43:08,2026-03-15 07:57:31,Service Desk
+RITM400006,Distribution List Update,user.181,Closed,2025-12-21 01:57:04,2025-12-21 12:17:28,Service Desk
+RITM400007,Account Unlock,user.936,Closed,2025-12-17 17:54:11,2025-12-18 00:46:07,Service Desk
+RITM400008,Password Reset,user.973,Closed,2026-03-14 20:13:08,2026-03-15 02:53:41,Service Desk
+RITM400009,New Laptop Request,user.553,Closed,2026-03-05 09:34:59,2026-03-05 19:39:39,Service Desk
+RITM400010,Shared Drive Access,user.502,Closed,2025-12-31 12:51:56,2025-12-31 14:05:17,Service Desk
+RITM400011,Shared Mailbox Access,user.869,Closed,2026-01-22 19:16:18,2026-01-22 22:52:09,Service Desk
+RITM400012,Software Installation,user.577,Closed,2026-01-15 07:09:37,2026-01-15 21:57:08,Service Desk
+RITM400013,VPN Access Request,user.267,Closed,2026-01-06 04:22:05,2026-01-06 11:51:29,Service Desk
+RITM400014,Account Unlock,user.127,Closed,2026-01-03 18:41:32,2026-01-04 00:05:12,Service Desk
+RITM400015,Account Unlock,user.279,Closed,2026-02-05 02:41:32,2026-02-05 06:22:25,Service Desk
+RITM400016,New Laptop Request,user.263,Closed,2026-01-27 03:34:37,2026-01-28 12:44:46,Service Desk
+RITM400017,New Laptop Request,user.460,Closed,2026-01-09 10:47:00,2026-01-09 11:30:14,Service Desk
+RITM400018,Software Installation,user.513,Closed,2026-01-17 01:09:58,2026-01-17 04:22:19,Service Desk
+RITM400019,VPN Access Request,user.190,Closed,2026-01-27 12:27:49,2026-01-27 14:42:35,Service Desk
+RITM400020,Shared Mailbox Access,user.338,Closed,2026-03-02 21:12:07,2026-03-03 10:20:24,Service Desk
+RITM400021,Account Unlock,user.607,Closed,2026-01-05 00:44:33,2026-01-05 01:49:13,Service Desk
+RITM400022,Distribution List Update,user.956,Closed,2026-01-30 00:27:57,2026-01-30 00:44:09,Service Desk
+RITM400023,Software Installation,user.409,Closed,2026-01-07 05:21:51,2026-01-07 21:26:08,Service Desk
+RITM400024,Account Unlock,user.914,Closed,2025-12-28 15:17:09,2025-12-28 22:10:36,Service Desk
+RITM400025,Account Unlock,user.235,Closed,2026-03-10 09:14:02,2026-03-11 11:50:17,Service Desk
+RITM400026,Password Reset,user.715,Closed,2026-02-18 05:19:38,2026-02-18 18:53:35,Service Desk
+RITM400027,Shared Drive Access,user.573,Closed,2026-03-15 08:38:16,2026-03-15 12:01:37,Service Desk
+RITM400028,Password Reset,user.842,Closed,2025-12-31 11:51:41,2025-12-31 17:03:32,Service Desk
+RITM400029,Account Unlock,user.504,Closed,2026-02-02 11:01:17,2026-02-02 16:09:26,Service Desk
+RITM400030,Shared Drive Access,user.166,Closed,2026-02-09 13:36:06,2026-02-09 14:00:33,Service Desk
+RITM400031,Distribution List Update,user.332,Closed,2026-03-09 13:29:58,2026-03-09 15:11:26,Service Desk
+RITM400032,Password Reset,user.782,Closed,2025-12-20 12:30:02,2025-12-20 14:34:26,Service Desk
+RITM400033,Distribution List Update,user.841,Closed,2026-01-07 09:10:18,2026-01-07 12:18:25,Service Desk
+RITM400034,Account Unlock,user.345,Closed,2025-12-19 22:04:55,2025-12-20 03:54:13,Service Desk
+RITM400035,Password Reset,user.475,Closed,2026-01-03 04:07:24,2026-01-03 08:21:13,Service Desk
+RITM400036,Distribution List Update,user.407,Closed,2026-01-20 06:43:05,2026-01-20 13:57:09,Service Desk
+RITM400037,Software Installation,user.643,Closed,2026-01-15 04:26:43,2026-01-15 05:08:05,Service Desk
+RITM400038,Software Installation,user.362,Closed,2025-12-19 05:50:15,2025-12-19 09:49:40,Service Desk
+RITM400039,Account Unlock,user.818,Closed,2026-02-22 08:12:11,2026-02-23 12:12:05,Service Desk
+RITM400040,Software Installation,user.129,Closed,2026-02-02 07:58:32,2026-02-02 11:31:08,Service Desk
+RITM400041,Software Installation,user.759,Closed,2026-02-23 21:08:04,2026-02-24 16:18:51,Service Desk
+RITM400042,New Laptop Request,user.252,Closed,2026-03-02 03:21:56,2026-03-02 23:06:06,Service Desk
+RITM400043,Shared Drive Access,user.742,Closed,2026-01-24 15:46:11,2026-01-24 21:43:42,Service Desk
+RITM400044,Distribution List Update,user.161,Closed,2026-02-26 18:28:03,2026-02-27 02:25:24,Service Desk
+RITM400045,Shared Drive Access,user.933,Closed,2026-03-09 16:51:41,2026-03-09 18:49:39,Service Desk
+RITM400046,Distribution List Update,user.132,Closed,2026-03-15 11:45:32,2026-03-15 23:25:26,Service Desk
+RITM400047,Distribution List Update,user.219,Closed,2025-12-25 07:13:35,2025-12-25 12:06:03,Service Desk
+RITM400048,Account Unlock,user.764,Closed,2025-12-20 01:00:25,2025-12-20 05:59:50,Service Desk
+RITM400049,Distribution List Update,user.566,Closed,2026-02-26 03:08:24,2026-02-26 18:23:18,Service Desk
+RITM400050,Software Installation,user.776,Closed,2026-03-03 06:15:13,2026-03-03 09:17:12,Service Desk
+RITM400051,Software Installation,user.865,Closed,2026-01-10 13:22:23,2026-01-10 16:52:28,Service Desk
+RITM400052,Shared Drive Access,user.515,Closed,2025-12-20 18:41:24,2025-12-20 20:04:34,Service Desk
+RITM400053,Distribution List Update,user.864,Closed,2026-01-09 14:29:45,2026-01-09 21:04:57,Service Desk
+RITM400054,Distribution List Update,user.266,Closed,2026-01-23 20:01:09,2026-01-24 18:29:17,Service Desk
+RITM400055,Account Unlock,user.924,Closed,2026-01-10 01:26:53,2026-01-10 03:59:46,Service Desk
+RITM400056,New Laptop Request,user.765,Closed,2026-01-23 21:52:26,2026-01-24 05:09:28,Service Desk
+RITM400057,Shared Drive Access,user.520,Closed,2026-01-30 17:21:56,2026-01-30 20:21:40,Service Desk
+RITM400058,Distribution List Update,user.144,Closed,2026-01-08 21:44:50,2026-01-09 06:57:14,Service Desk
+RITM400059,Account Unlock,user.646,Closed,2025-12-30 12:14:54,2025-12-30 22:11:15,Service Desk
+RITM400060,Shared Drive Access,user.534,Closed,2026-02-05 08:31:40,2026-02-05 14:36:34,Service Desk
+RITM400061,Shared Drive Access,user.701,Closed,2026-02-28 07:52:36,2026-02-28 08:48:54,Service Desk
+RITM400062,New Laptop Request,user.546,Closed,2026-03-13 07:25:55,2026-03-13 16:24:54,Service Desk
+RITM400063,Account Unlock,user.249,Closed,2026-03-13 02:46:43,2026-03-14 05:25:43,Service Desk
+RITM400064,Password Reset,user.601,Closed,2025-12-29 15:32:02,2025-12-29 16:40:53,Service Desk
+RITM400065,Software Installation,user.372,Closed,2026-01-01 03:04:26,2026-01-01 20:49:01,Service Desk
+RITM400066,Software Installation,user.249,Closed,2026-02-06 23:46:13,2026-02-07 02:35:41,Service Desk
+RITM400067,VPN Access Request,user.417,Closed,2026-03-09 17:37:24,2026-03-09 20:52:35,Service Desk
+RITM400068,Software Installation,user.333,Closed,2026-02-05 04:24:36,2026-02-05 12:12:18,Service Desk
+RITM400069,VPN Access Request,user.262,Closed,2025-12-22 05:42:01,2025-12-22 16:29:22,Service Desk
+RITM400070,Software Installation,user.557,Closed,2026-02-27 14:45:53,2026-02-27 15:55:20,Service Desk
+RITM400071,Software Installation,user.162,Closed,2026-01-31 14:09:03,2026-01-31 18:40:53,Service Desk
+RITM400072,Password Reset,user.459,Closed,2026-02-14 00:00:23,2026-02-14 03:35:40,Service Desk
+RITM400073,Password Reset,user.332,Closed,2026-03-10 09:32:30,2026-03-10 22:42:15,Service Desk
+RITM400074,Password Reset,user.208,Closed,2026-01-02 13:14:28,2026-01-02 20:15:04,Service Desk
+RITM400075,VPN Access Request,user.541,Closed,2026-02-07 07:11:17,2026-02-07 08:16:45,Service Desk
+RITM400076,Password Reset,user.740,Closed,2026-01-25 09:30:47,2026-01-25 11:28:43,Service Desk
+RITM400077,Password Reset,user.331,Closed,2025-12-26 06:28:03,2025-12-26 13:59:36,Service Desk
+RITM400078,Distribution List Update,user.927,Closed,2026-01-28 22:21:18,2026-01-29 06:42:24,Service Desk
+RITM400079,Software Installation,user.625,Closed,2025-12-24 19:27:14,2025-12-24 21:21:58,Service Desk
+RITM400080,Software Installation,user.409,Closed,2026-03-09 17:41:39,2026-03-09 23:09:55,Service Desk
+RITM400081,Software Installation,user.713,Closed,2026-01-14 00:14:11,2026-01-14 06:30:21,Service Desk
+RITM400082,Distribution List Update,user.376,Closed,2026-01-26 06:26:01,2026-01-26 19:10:11,Service Desk
+RITM400083,Password Reset,user.872,Closed,2026-01-02 21:56:11,2026-01-03 06:18:14,Service Desk
+RITM400084,Software Installation,user.650,Closed,2026-01-08 13:03:54,2026-01-08 22:42:10,Service Desk
+RITM400085,Distribution List Update,user.204,Closed,2025-12-22 23:26:40,2025-12-22 23:35:24,Service Desk
+RITM400086,VPN Access Request,user.628,Closed,2026-02-13 04:22:05,2026-02-13 07:51:06,Service Desk
+RITM400087,Distribution List Update,user.818,Closed,2026-02-13 08:03:40,2026-02-13 08:44:36,Service Desk
+RITM400088,New Laptop Request,user.461,Closed,2026-03-11 12:52:57,2026-03-12 03:32:54,Service Desk
+RITM400089,Password Reset,user.864,Closed,2026-03-04 23:42:24,2026-03-05 00:30:24,Service Desk
+RITM400090,New Laptop Request,user.881,Closed,2026-01-14 11:51:49,2026-01-14 13:21:50,Service Desk
+RITM400091,Software Installation,user.851,Closed,2026-02-02 19:24:02,2026-02-03 00:03:50,Service Desk
+RITM400092,Software Installation,user.588,Closed,2025-12-22 09:30:26,2025-12-22 11:30:15,Service Desk
+RITM400093,Software Installation,user.269,Closed,2026-01-08 15:43:02,2026-01-08 21:49:26,Service Desk
+RITM400094,Shared Drive Access,user.376,Closed,2026-01-03 12:42:20,2026-01-03 15:56:56,Service Desk
+RITM400095,VPN Access Request,user.319,Closed,2026-02-10 19:10:12,2026-02-11 11:41:57,Service Desk
+RITM400096,Password Reset,user.996,Closed,2026-01-16 17:44:20,2026-01-17 15:52:13,Service Desk
+RITM400097,Shared Drive Access,user.360,Closed,2026-02-23 16:41:38,2026-02-23 18:25:31,Service Desk
+RITM400098,Account Unlock,user.369,Closed,2026-02-07 06:56:29,2026-02-08 06:31:25,Service Desk
+RITM400099,Account Unlock,user.919,Closed,2026-02-01 10:56:58,2026-02-02 20:08:13,Service Desk
+RITM400100,Password Reset,user.739,Closed,2026-02-25 15:17:05,2026-02-25 16:08:09,Service Desk
+RITM400101,Software Installation,user.584,Closed,2026-01-24 04:33:18,2026-01-24 10:34:41,Service Desk
+RITM400102,Software Installation,user.116,Closed,2026-03-14 19:36:59,2026-03-14 21:20:26,Service Desk
+RITM400103,Software Installation,user.127,Closed,2025-12-25 06:11:23,2025-12-25 12:59:23,Service Desk
+RITM400104,Account Unlock,user.126,Closed,2025-12-28 06:20:24,2025-12-28 07:28:55,Service Desk
+RITM400105,Software Installation,user.849,Closed,2026-01-31 04:23:53,2026-02-01 02:16:13,Service Desk
